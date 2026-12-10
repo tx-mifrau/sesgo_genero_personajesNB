@@ -1,4 +1,4 @@
-# sesgo-genero-personajesNB
+# sesgo_genero_personajesNB
 
 Datos y resultados del análisis de las marcas de género en *A Psalm for the Wild-Built* y *Freshwater*. El repositorio reúne las anotaciones del original y de las traducciones humana y automática.
 
