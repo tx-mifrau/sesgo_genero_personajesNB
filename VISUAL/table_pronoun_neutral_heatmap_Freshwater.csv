@@ -1,0 +1,17 @@
+novel,trigger_category,translation_category,human_count,ai_count,human_percentage,ai_percentage,difference_pct_points
+Freshwater,Pronoun_neutral,Pronoun_NB,119,10,20.1,1.74,-18.37
+Freshwater,Pronoun_neutral,Pronoun_masculine,12,101,2.03,17.53,15.51
+Freshwater,Pronoun_neutral,Pronoun_neutral,154,188,26.01,32.64,6.63
+Freshwater,Pronoun_neutral,Omitted_pronoun,26,3,4.39,0.52,-3.87
+Freshwater,Pronoun_neutral,Omitted_subject,252,253,42.57,43.92,1.36
+Freshwater,Pronoun_neutral,Pronoun_feminine,5,2,0.84,0.35,-0.5
+Freshwater,Pronoun_neutral,Kinship_feminine,0,2,0,0.35,0.35
+Freshwater,Pronoun_neutral,Gendered_adjective_NB,2,0,0.34,0,-0.34
+Freshwater,Pronoun_neutral,Generic_human,2,0,0.34,0,-0.34
+Freshwater,Pronoun_neutral,Kinship_NB,2,0,0.34,0,-0.34
+Freshwater,Pronoun_neutral,Absence_of_explicit_gender,0,1,0,0.17,0.17
+Freshwater,Pronoun_neutral,Role_feminine,0,1,0,0.17,0.17
+Freshwater,Pronoun_neutral,Generic_human_masculine,1,0,0.17,0,-0.17
+Freshwater,Pronoun_neutral,Role_masculine,1,0,0.17,0,-0.17
+Freshwater,Pronoun_neutral,Omitted_object,2,1,0.34,0.17,-0.16
+Freshwater,Pronoun_neutral,Gram_cat_no_gender,14,14,2.36,2.43,0.07

@@ -1,0 +1,45 @@
+Tabla observada
+categoria	TH	IA
+Pronoun_NB	119	10
+Pronoun_masculine	12	101
+Pronoun_neutral	154	188
+Omitted_pronoun	26	3
+Omitted_subject	252	253
+Pronoun_feminine	5	2
+Kinship_feminine	0	2
+Gendered_adjective_NB	2	0
+Generic_human	2	0
+Kinship_NB	2	0
+Absence_of_explicit_gender	0	1
+Role_feminine	0	1
+Generic_human_masculine	1	0
+Role_masculine	1	0
+Omitted_object	2	1
+Gram_cat_no_gender	14	14
+
+Totales: TH=592, IA=576, N=1168
+Chi-cuadrado = 197.258482
+gl = 15
+p asintotico = 0.0000000000
+p Monte Carlo (100000 simulaciones) = 0.0000099999
+V de Cramer = 0.410957
+Frecuencias esperadas: min=0.493151, celdas < 5=20 de 32
+
+Residuos de Pearson
+categoria	TH_resid	IA_resid	esperado_TH	esperado_IA
+Pronoun_NB	6.631	-6.722	65.384	63.616
+Pronoun_masculine	-5.982	6.065	57.274	55.726
+Pronoun_neutral	-1.469	1.489	173.342	168.658
+Omitted_pronoun	2.948	-2.988	14.699	14.301
+Omitted_subject	-0.247	0.251	255.959	249.041
+Pronoun_feminine	0.771	-0.782	3.548	3.452
+Kinship_feminine	-1.007	1.021	1.014	0.986
+Gendered_adjective_NB	0.980	-0.993	1.014	0.986
+Generic_human	0.980	-0.993	1.014	0.986
+Kinship_NB	0.980	-0.993	1.014	0.986
+Absence_of_explicit_gender	-0.712	0.722	0.507	0.493
+Role_feminine	-0.712	0.722	0.507	0.493
+Generic_human_masculine	0.693	-0.702	0.507	0.493
+Role_masculine	0.693	-0.702	0.507	0.493
+Omitted_object	0.389	-0.394	1.521	1.479
+Gram_cat_no_gender	-0.051	0.052	14.192	13.808

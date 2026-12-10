@@ -1,0 +1,12 @@
+novel,trigger_category,translation_category,human_count,ai_count,human_percentage,ai_percentage,difference_pct_points
+Psalm,Pronoun_NB,non_translated,0,18,0,3.14,3.14
+Psalm,Pronoun_NB,Pronoun_NB,29,15,4.97,2.62,-2.36
+Psalm,Pronoun_NB,Pronoun_neutral,77,89,13.21,15.53,2.32
+Psalm,Pronoun_NB,Omitted_subject,325,307,55.75,53.58,-2.17
+Psalm,Pronoun_NB,Omitted_pronoun,132,124,22.64,21.64,-1
+Psalm,Pronoun_NB,Omitted_object,0,1,0,0.17,0.17
+Psalm,Pronoun_NB,Proper_noun,0,1,0,0.17,0.17
+Psalm,Pronoun_NB,Generic_human,1,0,0.17,0,-0.17
+Psalm,Pronoun_NB,Role_NB,1,0,0.17,0,-0.17
+Psalm,Pronoun_NB,Gram_cat_no_gender,16,16,2.74,2.79,0.05
+Psalm,Pronoun_NB,Gendered_adjective_NB,2,2,0.34,0.35,0.01
